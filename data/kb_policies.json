@@ -1,0 +1,20 @@
+[
+  {
+    "id": "policy_refund_01",
+    "category": "refunds",
+    "title": "Standard Refund Policy",
+    "content": "Customers may request a full refund within 30 days of delivery for unused items or damaged products. Refunds over $50 require supervisor approval before processing."
+  },
+  {
+    "id": "policy_shipping_01",
+    "category": "shipping",
+    "title": "Shipping & Delivery Timelines",
+    "content": "Standard shipping takes 3 to 5 business days. Express shipping takes 1 to 2 business days. Tracking numbers are emailed once the order status changes to SHIPPED."
+  },
+  {
+    "id": "policy_warranty_01",
+    "category": "warranty",
+    "title": "Electronics Warranty",
+    "content": "All electronics include a 1-year limited manufacturer warranty covering hardware defects. Accidental physical damage is not covered under standard warranty."
+  }
+]
